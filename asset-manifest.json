@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gujarati-new-year-react/static/css/main.999e23ed.css",
+    "main.js": "/gujarati-new-year-react/static/js/main.46e9e83d.js",
+    "index.html": "/gujarati-new-year-react/index.html",
+    "main.999e23ed.css.map": "/gujarati-new-year-react/static/css/main.999e23ed.css.map",
+    "main.46e9e83d.js.map": "/gujarati-new-year-react/static/js/main.46e9e83d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.999e23ed.css",
+    "static/js/main.46e9e83d.js"
+  ]
+}
